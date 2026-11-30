@@ -59,7 +59,9 @@
             "files": [
               "London Symphony Orchestra, Sir Charles Mackerras (1965).wav",
               "Philharmonia Orchestra London, Georg Randolph Warren (1982).wav",
-              "Philharmonie Lugansk, Kurt Schmid.wav"
+              "Philharmonie Lugansk, Kurt Schmid.wav",
+              "K&K Philharmoniker, Kendlinger (2010).wav",
+              "Wiener Volksopernorchester, Franz Bauer-Theussl (1985).wav"
             ],
             "color": "#dbeafe"
           },
@@ -71,7 +73,9 @@
               "VPO-1980.wav",
               "VPO-1987.wav",
               "VPO-1989.wav",
-              "VPO-2022.wav"
+              "VPO-2022.wav",
+              "VPO-2010.wav",
+              "VPO-2002.wav"
             ],
             "color": "#dcfce7"
           }
